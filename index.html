@@ -131,10 +131,13 @@ a:focus-visible,button:focus-visible{outline:4px solid #ffd23f;outline-offset:3p
         <h3 style="margin: 4px 0 0; font-family: 'Jersey 15', Fredoka, sans-serif; font-weight: 400; font-size: 32px; line-height: 1.05; color: #ffd23f">A tower to climb</h3>
         <p style="margin: 0">It stands alone on an island, with a light at the very top.</p>
       </article>
-      <article style="display: flex; flex-direction: column; gap: 12px">
-        <img loading="lazy" src="img/dwarf-throne.png" alt="Under-Peak, the dwarves' city inside the mountain: Kreos meets a dwarf miner in the throne hall" style="display: block; width: 100%; aspect-ratio: 10 / 7; object-fit: cover; image-rendering: pixelated; border: 4px solid #ffffff; box-sizing: border-box">
-        <h3 style="margin: 4px 0 0; font-family: 'Jersey 15', Fredoka, sans-serif; font-weight: 400; font-size: 32px; line-height: 1.05; color: #ffd23f">A dwarven kingdom</h3>
-        <p style="margin: 0">Light the great lamps under the mountain and help the dwarves come home.</p>
+      <article id="kingdoms" style="display: flex; flex-direction: column; gap: 12px">
+        <button type="button" id="kingimgbtn" aria-label="Show the next kingdom" style="display: block; width: 100%; padding: 0; border: 0; background: none; cursor: pointer">
+          <img id="kingimg" loading="lazy" src="img/inchworth-throne.png" alt="Castle Inchworth: Kreos walks the red carpet to the ruler on the throne, between two guards" style="display: block; width: 100%; aspect-ratio: 10 / 7; object-fit: cover; image-rendering: pixelated; border: 4px solid #ffffff; box-sizing: border-box">
+        </button>
+        <h3 style="margin: 4px 0 0; font-family: 'Jersey 15', Fredoka, sans-serif; font-weight: 400; font-size: 32px; line-height: 1.05; color: #ffd23f">Kingdoms to explore</h3>
+        <p id="kingtext" style="margin: 0">Visit the ruler in Castle Inchworth, who always has a tale to tell.</p>
+        <div role="group" aria-label="Kingdoms" id="kingtabs" style="display: flex; flex-wrap: wrap; gap: 8px"></div>
       </article>
       <article style="display: flex; flex-direction: column; gap: 12px">
         <img loading="lazy" src="img/dungeon-map.png" alt="The map of the Long Stair, a dungeon under the mountain: rooms, tunnels, an underground lake, chests and ore" style="display: block; width: 100%; aspect-ratio: 10 / 7; object-fit: cover; image-rendering: pixelated; border: 4px solid #ffffff; box-sizing: border-box">
@@ -209,6 +212,28 @@ a:focus-visible,button:focus-visible{outline:4px solid #ffd23f;outline-offset:3p
     document.getElementById('hmin').style.transform = 'rotate(' + turns * 360 + 'deg)';
     document.getElementById('hhour').style.transform = 'rotate(' + turns * 120 + 'deg)';
   });
+})();
+</script>
+<script>
+(function () {
+  // Add a kingdom: one more line here, and a picture in img/
+  var K = [
+    { name: 'Castle Inchworth', src: 'img/inchworth-throne.png', alt: 'Castle Inchworth: Kreos walks the red carpet to the ruler on the throne, between two guards', text: 'Visit the ruler in Castle Inchworth, who always has a tale to tell.' },
+    { name: 'Under-Peak', src: 'img/dwarf-throne.png', alt: 'Under-Peak, the dwarves’ kingdom inside the mountain: Kreos meets a dwarf miner in the throne hall', text: 'Light the great lamps under the mountain and help the dwarves come home.' }
+  ], i = 0, tabs = document.getElementById('kingtabs');
+  function show(n) {
+    i = (n + K.length) % K.length; var k = K[i], im = document.getElementById('kingimg');
+    im.src = k.src; im.alt = k.alt; document.getElementById('kingtext').textContent = k.text;
+    [].forEach.call(tabs.children, function (b, j) { var on = j === i; b.setAttribute('aria-pressed', on); b.style.background = on ? '#ffd23f' : 'transparent'; b.style.color = on ? '#18202b' : '#ffffff'; });
+  }
+  K.forEach(function (k, j) {
+    var im = new Image(); im.src = k.src;
+    var b = document.createElement('button'); b.type = 'button'; b.textContent = k.name; b.className = 'press';
+    b.style.cssText = 'font: 600 15px Poppins, sans-serif; padding: 6px 14px; border-radius: 999px; border: 2px solid #ffd23f; cursor: pointer';
+    b.addEventListener('click', function () { show(j); }); tabs.appendChild(b);
+  });
+  document.getElementById('kingimgbtn').addEventListener('click', function () { show(i + 1); });
+  show(0);
 })();
 </script>
 </body>
