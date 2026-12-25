@@ -72,7 +72,7 @@ a:focus-visible,button:focus-visible{outline:4px solid #ffd23f;outline-offset:3p
         <p style="margin: 0">Pitch a tent, make water safe to drink, and find the way with a map and compass.</p>
       </article>
       <article style="display: flex; flex-direction: column; gap: 12px">
-        <img loading="lazy" src="img/4016238cb3a1e1dd45a41b64a0a56cc7.jpg" alt="The city square: a tall clock tower, a stage with red curtains and a bus stop" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px">
+        <img loading="lazy" src="img/city-map.jpg" alt="The map of the city: nine blocks, from Restaurant Row and the Arts Block to the skate park and the town square" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px">
         <h3 style="margin: 4px 0 0; font-family: Fredoka, sans-serif; font-weight: 600; font-size: 26px; line-height: 1.15">Take the bus to the city</h3>
         <p style="margin: 0">Nine blocks to explore, with a real timetable. Don’t miss the last bus home.</p>
       </article>
@@ -82,9 +82,19 @@ a:focus-visible,button:focus-visible{outline:4px solid #ffd23f;outline-offset:3p
         <p style="margin: 0">Ask the guests what they want, draw the plan, and watch it go up.</p>
       </article>
       <article style="display: flex; flex-direction: column; gap: 12px">
-        <img loading="lazy" src="img/2fecb77d442fb5714024042ef994fbc5.jpg" alt="Long, long ago: a volcano, palm trees, a baby dinosaur and a glowing clock door" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px">
+        <button type="button" id="timeclock" class="press" aria-label="Turn the clock to another time" style="position: relative; display: block; width: 100%; padding: 0; border: 0; background: none; cursor: pointer; border-radius: 10px">
+          <img id="timeimg" loading="lazy" src="img/2fecb77d442fb5714024042ef994fbc5.jpg" alt="Long, long ago: a volcano, palm trees, a baby dinosaur and a glowing clock door" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px">
+          <span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)" id="timename" aria-live="polite">Long, long ago</span>
+          <svg viewBox="0 0 100 100" aria-hidden="true" style="position: absolute; right: 12px; top: 12px; width: 25%; max-width: 92px; filter: drop-shadow(0 3px 0 rgba(0,0,0,.35))">
+            <circle cx="50" cy="50" r="46" fill="#fff6d0" stroke="#7a3b16" stroke-width="7"/>
+            <g fill="#18202b"><circle cx="50" cy="13" r="3"/><circle cx="87" cy="50" r="3"/><circle cx="50" cy="87" r="3"/><circle cx="13" cy="50" r="3"/></g>
+            <line id="hhour" x1="50" y1="50" x2="50" y2="30" stroke="#18202b" stroke-width="6" stroke-linecap="round" style="transform-origin: 50px 50px; transition: transform .6s"/>
+            <line id="hmin" x1="50" y1="50" x2="50" y2="18" stroke="#c0392b" stroke-width="4" stroke-linecap="round" style="transform-origin: 50px 50px; transition: transform .6s"/>
+            <circle cx="50" cy="50" r="5" fill="#18202b"/>
+          </svg>
+        </button>
         <h3 style="margin: 4px 0 0; font-family: Fredoka, sans-serif; font-weight: 600; font-size: 26px; line-height: 1.15">Step through the clock</h3>
-        <p style="margin: 0">Each turn of the dial takes you to another time: long, long ago, a hundred years ago, or a hundred years from now.</p>
+        <p style="margin: 0">Each turn of the dial takes you to another time. Click the picture to turn it.</p>
       </article>
       <article style="display: flex; flex-direction: column; gap: 12px">
         <img loading="lazy" src="img/9bff5fc6153167a9b3af56c332b65458.jpg" alt="Kreos in a helmet, jumping a skateboard past a lamppost and a row of stars" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 100%; border-radius: 10px">
@@ -117,9 +127,24 @@ a:focus-visible,button:focus-visible{outline:4px solid #ffd23f;outline-offset:3p
         <p style="margin: 0">Five Star Knights, and a faded land that needs its music back.</p>
       </article>
       <article style="display: flex; flex-direction: column; gap: 12px">
-        <img loading="lazy" src="img/63ceb60e3f1c3789568aabfeae6f64e0.png" alt="The top of a tower at night: a glowing circle, a ladder and scattered pages under purple clouds" style="display: block; width: 100%; aspect-ratio: 10 / 7; object-fit: cover; image-rendering: pixelated; border: 4px solid #ffffff; box-sizing: border-box">
+        <img loading="lazy" src="img/tower-wide.png" alt="The tower on its island at night, under a full moon, with rainbow light at the top" style="display: block; width: 100%; aspect-ratio: 10 / 7; object-fit: cover; image-rendering: pixelated; border: 4px solid #ffffff; box-sizing: border-box">
         <h3 style="margin: 4px 0 0; font-family: 'Jersey 15', Fredoka, sans-serif; font-weight: 400; font-size: 32px; line-height: 1.05; color: #ffd23f">A tower to climb</h3>
-        <p style="margin: 0">Somebody is playing a lute up there. Go and find out who.</p>
+        <p style="margin: 0">It stands alone on an island, with a light at the very top.</p>
+      </article>
+      <article style="display: flex; flex-direction: column; gap: 12px">
+        <img loading="lazy" src="img/dwarf-throne.png" alt="Under-Peak, the dwarves' city inside the mountain: Kreos meets a dwarf miner in the throne hall" style="display: block; width: 100%; aspect-ratio: 10 / 7; object-fit: cover; image-rendering: pixelated; border: 4px solid #ffffff; box-sizing: border-box">
+        <h3 style="margin: 4px 0 0; font-family: 'Jersey 15', Fredoka, sans-serif; font-weight: 400; font-size: 32px; line-height: 1.05; color: #ffd23f">A dwarven kingdom</h3>
+        <p style="margin: 0">Light the great lamps under the mountain and help the dwarves come home.</p>
+      </article>
+      <article style="display: flex; flex-direction: column; gap: 12px">
+        <img loading="lazy" src="img/63ceb60e3f1c3789568aabfeae6f64e0.png" alt="The top of a tower at night: a glowing circle, a ladder and scattered pages under purple clouds" style="display: block; width: 100%; aspect-ratio: 10 / 7; object-fit: cover; image-rendering: pixelated; border: 4px solid #ffffff; box-sizing: border-box">
+        <h3 style="margin: 4px 0 0; font-family: 'Jersey 15', Fredoka, sans-serif; font-weight: 400; font-size: 32px; line-height: 1.05; color: #ffd23f">Who’s up there?</h3>
+        <p style="margin: 0">Somebody is playing a lute at the top. Climb up and find out who.</p>
+      </article>
+      <article style="display: flex; flex-direction: column; gap: 12px">
+        <img loading="lazy" src="img/battle.png" alt="A battle in the mountains: Kreos with a sword and shield faces the Prickly Cutout, a grumpy painted cactus" style="display: block; width: 100%; aspect-ratio: 10 / 7; object-fit: cover; image-rendering: pixelated; border: 4px solid #ffffff; box-sizing: border-box">
+        <h3 style="margin: 4px 0 0; font-family: 'Jersey 15', Fredoka, sans-serif; font-weight: 400; font-size: 32px; line-height: 1.05; color: #ffd23f">Battles to win</h3>
+        <p style="margin: 0">Swing a sword or cast a spell, and call in a companion once per battle.</p>
       </article>
     </div>
   </div>
@@ -169,5 +194,22 @@ a:focus-visible,button:focus-visible{outline:4px solid #ffd23f;outline-offset:3p
   </div>
 </footer>
 </div>
+<script>
+(function () {
+  var T = [
+    { src: 'img/2fecb77d442fb5714024042ef994fbc5.jpg', name: 'Long, long ago', alt: 'Long, long ago: a volcano, palm trees, a baby dinosaur and a glowing clock door' },
+    { src: 'img/time-100-years-ago.jpg', name: 'A hundred years ago', alt: 'A hundred years ago: the clock tower going up in scaffolding, a horse and cart, and log cabins' },
+    { src: 'img/time-100-years-from-now.jpg', name: 'A hundred years from now', alt: 'A hundred years from now: glowing towers covered in gardens, and a fish made of light in the sky' }
+  ], i = 0, turns = 0, b = document.getElementById('timeclock');
+  T.forEach(function (x) { var im = new Image(); im.src = x.src; });
+  b.addEventListener('click', function () {
+    i = (i + 1) % T.length; turns++;
+    var im = document.getElementById('timeimg'); im.src = T[i].src; im.alt = T[i].alt;
+    document.getElementById('timename').textContent = T[i].name;
+    document.getElementById('hmin').style.transform = 'rotate(' + turns * 360 + 'deg)';
+    document.getElementById('hhour').style.transform = 'rotate(' + turns * 120 + 'deg)';
+  });
+})();
+</script>
 </body>
 </html>
