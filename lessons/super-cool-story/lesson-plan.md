@@ -7,7 +7,7 @@
 
 ## The big idea
 
-Good design starts with people, not with stuff. In *The Super Cool Story*, Cogi the turtle and Kreos the koala don't start building right away. They ask the birds what they need, spend a day living like them, gather ideas, and only then make something. Your students will do the same for a bird client of their own.
+Good design starts with people, not with stuff. In *The Super Cool Story*, Cogi the turtle and Kreos the koala don't start building right away. They ask the birds what they need, spend a day living like them, and sketch lots of ideas. Then they make quick prototypes on the ground, let the birds try them, and use the feedback to plan the real nest. Your students will do the same for a bird client of their own.
 
 ## What students will be able to do
 
@@ -23,9 +23,11 @@ Good design starts with people, not with stuff. In *The Super Cool Story*, Cogi 
 |---|---|---|---|---|
 | 1 | Understand | Cogi and Kreos ask the birds what they need | Read the story, then write the problem | 1, 2, 3 |
 | 2 | Empathize | Kreos tries feathers, Cogi climbs in a harness | Interview a bird client | 4 |
-| 3 | Ideate | Three nests, lots of opinions, one plan | Sketch, compare and combine | 5, 6 |
-| 4 | Prototype | The new nest gets built | Plan, shop and build | 7 |
-| 5 | Test | The birds move in | Test, fix, test again, share | 8, 9 |
+| 3 | Ideate | They sketch idea after idea, even the wild ones | Sketch, compare and combine | 5, 6 |
+| 4 | Prototype | They make three quick nests on the ground | Plan, shop and build | 7 |
+| 5 | Test | The birds try each nest and give feedback | Test, fix, test again, share | 8, 9 |
+
+**The steps aren't a straight line.** After the test, Cogi and Kreos go back to ideas. They combine what worked, and only then build the real nest in the tree. Point this out. Going back is part of the process, not a mistake.
 
 Other books and websites name or order these steps a little differently. That's fine. The thinking is the same.
 
@@ -74,7 +76,7 @@ Other books and websites name or order these steps a little differently. That's 
 | Minutes | What happens |
 |---|---|
 | 5 | **Hook.** Ask: "Have you ever been given something that didn't fit what you needed?" Share a few stories. |
-| 12 | **Read or watch** the story. Stop when the birds can't agree on the nest. Ask: "If you were Cogi and Kreos, what would you do first?" Then finish it. |
+| 12 | **Read or watch** the story. Stop when Ziggy says the birds can't agree on a design. Ask: "If you were Cogi and Kreos, what would you do first?" Then finish it. |
 | 10 | **Worksheet 1:** who is on the team? Students find evidence for each friend's strengths. |
 | 5 | **Worksheet 2:** put the story in order. |
 | 10 | **Worksheet 3:** the birds' needs. Teach **criteria** and **constraints** here. |
@@ -107,14 +109,16 @@ Other books and websites name or order these steps a little differently. That's 
 | 12 | **Worksheet 5:** each student works alone and quietly. Four ideas in four boxes, two or three minutes each. |
 | 8 | **Show and tell** in teams. Listeners say one thing they'd keep from each idea. |
 | 12 | **Worksheet 6:** score the team's top three ideas against the criteria. |
-| 5 | **Combine.** As in the story, make one plan out of the best parts. |
+| 5 | **Choose or combine.** Pick the idea to prototype, or mix the best parts of two. |
 | 3 | **Exit question:** "What did your team keep from an idea that didn't win?" |
 
 **Listen for:** teams that pick the best drawing or the loudest voice. Point them to the scores.
 
 ## Session 4: Prototype
 
-**Goal:** I can make a model that others can see, touch and test.
+**Goal:** I can make a quick model that my bird can see, touch and try.
+
+In the story, the prototypes are the simple nests on the ground, not the big one in the tree. Your students' nests are the same: made to be tried out and changed.
 
 | Minutes | What happens |
 |---|---|
@@ -130,14 +134,17 @@ Other books and websites name or order these steps a little differently. That's 
 
 ## Session 5: Test
 
-**Goal:** I can test fairly, learn from what goes wrong, and make it better.
+**Goal:** I can get feedback from my bird, test fairly, and make my nest better.
+
+A test has two parts: what the client says, and what happens when you try it. In the story, the birds do the testing.
 
 | Minutes | What happens |
 |---|---|
-| 5 | **What makes a test fair?** Change one thing at a time, and test every nest the same way. |
-| 10 | **Test 1** (worksheet 8). |
-| 10 | **Fix one thing**, then **test again.** |
-| 12 | **Gallery walk.** Each team tells its client's story and shows one thing that went wrong and what they did about it. |
+| 4 | **What makes a test fair?** Change one thing at a time, and test every nest the same way. |
+| 6 | **Your bird tries it.** The client looks it over and says one thing it likes and one thing it would change. The team listens and writes it down, with no arguing. |
+| 8 | **Test 1** (worksheet 8). |
+| 9 | **Fix one thing**, then **test again.** |
+| 10 | **Gallery walk.** Each team tells its client's story and shows one thing that went wrong and what they did about it. |
 | 8 | **Worksheet 9:** look back. |
 
 ### The three tests
@@ -146,7 +153,7 @@ Other books and websites name or order these steps a little differently. That's 
 2. **Easy to get into.** With one hand, put the bird in the nest and take it out again. Count the seconds. The aim is 5 seconds or less, without knocking anything over.
 3. **Colorful.** Show the nest to your client. Does it have at least three colors, and does the bird like it?
 
-**A question worth asking:** in the story, the birds move in and they're happy. But did anybody *test* the nest first? What would you have tested before the birds moved in?
+**A question worth asking:** in the story, one bird liked the safe nest and another loved the colors. What did that feedback change? What might have gone wrong if Cogi and Kreos had skipped the prototypes and built the big nest first?
 
 ---
 
