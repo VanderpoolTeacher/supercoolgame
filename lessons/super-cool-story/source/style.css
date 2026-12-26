@@ -1,0 +1,10 @@
+@import "fonts.css";
+@page{size:Letter;margin:0}*{box-sizing:border-box}body{margin:0;font:400 13pt/1.4 Poppins,sans-serif;color:#18202b;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.p{width:8.5in;height:11in;padding:.5in .6in .45in;position:relative;page-break-after:always;overflow:hidden;display:flex;flex-direction:column;gap:.15in}.p:last-child{page-break-after:auto}
+.nm{display:flex;gap:.3in;font-size:12pt}.nm span{flex:1;border-bottom:1.5px solid #18202b;padding-bottom:2px}.nm span+span{flex:.45}
+.hd{display:flex;align-items:center;gap:.18in;border:3px solid #18202b;border-radius:16px;padding:.08in .2in;min-height:.95in}.hd .n{width:.52in;height:.52in;border-radius:50%;border:3px solid #18202b;background:#8c52ff;color:#fff;font:700 20pt "Fredoka";display:grid;place-items:center;flex:none}.hd h1{font:700 25pt/1.05 "Fredoka";margin:0;color:#004aad}.hd small{display:block;font:500 12pt "Fredoka";color:#3b4552}.hd img{height:.95in;margin-left:auto}
+.st{display:inline-block;background:#07718a;color:#fff;border-radius:99px;padding:1px 12px;font:600 11pt "Fredoka";margin-bottom:2px}
+p{margin:0}.q{font-weight:600}.ln{border-bottom:1.3px solid #5c6672;height:.33in}.bx{border:2px solid #18202b;border-radius:12px;padding:.08in .13in;flex:1}.g2{display:grid;grid-template-columns:1fr 1fr;gap:.15in;flex:1}.lab{font-weight:600;font-size:12pt}
+table{border-collapse:collapse;width:100%}th,td{border:1.6px solid #18202b;padding:.06in .09in;text-align:left;vertical-align:top;font-size:12pt}th{background:#e4eefc;font-weight:600}td.c,th.c{text-align:center}
+.tip{border:2px dashed #07718a;border-radius:12px;padding:.07in .14in;font-size:12pt}.ft{margin-top:auto;font-size:9pt;color:#4b5563;display:flex;justify-content:space-between}
+.bl{display:inline-block;border-bottom:1.3px solid #5c6672;width:1.15in}
