@@ -10,7 +10,7 @@ Score the thinking, not how pretty the nest is. A nest that fell apart and taugh
 | **Empathize** | Uses the client's words to explain a need nobody said out loud | Uses the client's words as evidence | Has notes, but they don't shape the design | Guesses without asking |
 | **Ideate** | Four or more different ideas, and a plan that combines the best parts | Several different ideas, compared with the criteria | A few ideas that are nearly the same | One idea |
 | **Prototype** | Follows a labeled plan within budget, and explains any changes | Follows a labeled plan within budget | A model with a sketchy plan, or over budget | Little to test |
-| **Test** | Tests fairly, fixes the cause, and tests again | Tests fairly and makes a change | Tests, but changes nothing or many things at once | Doesn't test |
+| **Test** | Uses the client's feedback and a fair test, fixes the cause, and tests again | Gets feedback, tests fairly and makes a change | Tests, but changes nothing or many things at once | Doesn't test |
 | **Teamwork** | Brings out everybody's strengths | Shares jobs and listens | Works together some of the time | Works alone or takes over |
 
 **Total: ___ / 24**
@@ -28,14 +28,15 @@ Many questions have more than one good answer. Look for evidence from the story.
 
 **Worksheet 2: Put it in order**
 
-The order down the page is 4, 1, 6, 3, 2, 5.
+The order down the page is 4, 1, 6, 3, 2, 5, 7.
 
 1. The birds' old nest is falling apart.
-2. Cogi and Kreos ask the birds what they need.
-3. Kreos tries on feathers, and Cogi climbs in a harness.
-4. They make three different nests, and the birds can't agree.
-5. Everybody shares ideas and makes one plan.
-6. The birds move into their new home.
+2. Cogi and Kreos ask the birds what they need. (**Understand**)
+3. They sketch lots of different ideas. (**Ideate**)
+4. They make three quick nests on the ground. (**Prototype**)
+5. The birds try the nests and say what they think. (**Test**)
+6. Everybody combines the best ideas into one plan. (**Ideate** again)
+7. They build the real nest, and the birds move in.
 
 **Worksheet 3: What's the problem?**
 
@@ -56,6 +57,6 @@ Answers depend on the client. Each bird has one thing it says right away and one
 
 **Worksheets 5 to 8** are the team's own work. On worksheet 6, check the adding. On worksheet 7, check that the total is 20 tokens or less.
 
-**Worksheet 9: Look back.** Strong answers name a real problem from the test and what the team did about it.
+**Worksheet 9: Look back.** Strong answers name a real problem from the test and what the team did about it. For the story question: the feedback showed that some birds cared most about safety and others about color, so the new plan had a section for each. Without prototypes, Cogi and Kreos might have built a big nest that only some of the birds liked.
 
 **Word match (bonus):** criteria, C. Constraint, E. Prototype, A. Empathize, F. Ideate, B. Test, D.
